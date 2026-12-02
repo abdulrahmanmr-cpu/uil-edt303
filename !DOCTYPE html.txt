@@ -58,7 +58,7 @@
     const { useState, useMemo, useEffect } = React;
 
     // Optional Cloud Config (works automatically with local storage out-of-the-box)
-    const CUSTOM_FIREBASE_CONFIG = null;
+    const const CUSTOM_FIREBASE_CONFIG = {https://console.firebase.google.com/project/uiledt303/overview };
 
     // Lightweight Icon Wrapper using Lucide global
 // ... existing code ... -->
